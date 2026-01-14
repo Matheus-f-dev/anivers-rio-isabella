@@ -1,13 +1,13 @@
 // trigger to play music in the background with sweetalert
 window.addEventListener('load', () => {
     Swal.fire({
-        title: 'Do you want to play music in the background?',
+        title: 'Deseja tocar música de fundo?',
         icon: 'warning',
         showCancelButton: true,
         confirmButtonColor: '#3085d6',
         cancelButtonColor: '#d33',
-        confirmButtonText: 'Yes',
-        cancelButtonText: 'No',
+        confirmButtonText: 'Sim',
+        cancelButtonText: 'Não',
     }).then((result) => {
         if (result.isConfirmed) {
             document.querySelector('.song').play();
@@ -209,7 +209,6 @@ const animationTimeline = () => {
         0.7, {
             opacity: 0,
             y: -50,
-            // scale: 0.3,
             rotation: 150,
             skewX: "30deg",
             ease: Elastic.easeOut.config(1, 0.5),
@@ -239,6 +238,9 @@ const animationTimeline = () => {
         },
         "party"
     )
+    .to(".next-btn", 0.5, {
+        opacity: 1,
+    }, "+=1")
     .staggerTo(
         ".eight svg",
         1.5, {
@@ -249,24 +251,23 @@ const animationTimeline = () => {
             repeatDelay: 1.4,
         },
         0.3
-    )
-    .to(".six", 0.5, {
-        opacity: 0,
-        y: 30,
-        zIndex: "-1",
-    })
-    .staggerFrom(".nine p", 1, ideaTextTrans, 1.2)
-    .to(
-        ".last-smile",
-        0.5, {
-            rotation: 90,
-        },
-        "+=1"
     );
 
     // Restart Animation on click
     const replyBtn = document.getElementById("replay");
     replyBtn.addEventListener("click", () => {
         tl.restart();
+    });
+
+    // Next button to redirect to messages page
+    const nextBtn = document.getElementById("nextBtn");
+    nextBtn.addEventListener("click", () => {
+        window.location.href = "mensagens.html";
+    });
+
+    // Skip animation on fake button click
+    const fakeBtn = document.querySelector(".fake-btn");
+    fakeBtn.addEventListener("click", () => {
+        tl.seek("party");
     });
 }

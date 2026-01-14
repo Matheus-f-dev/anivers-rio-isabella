@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
+  <title>Mensagens Especiais - Isabella</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/mensagens.css" />
+</head>
+<body>
+  <div class="container">
+    <h1 class="title">Mensagens Especiais para Você</h1>
+    
+    <div class="cards-container">
+      <div class="card" data-message="Feliz aniversário, Isa! 🎂&#10;&#10;Queria te agradecer por ser muito mais que uma chefe pra mim. Mesmo que eu tire seu juízo de vez em quando, saiba que eu aprendo demais com você e admiro muito a pessoa que você é.&#10;&#10;Que seu novo ciclo tenha muito sucesso, dinheiro no bolso e que o estresse que eu te causo seja compensado por boas risadas e ótimos resultados. Aproveita seu dia, você merece o mundo!&#10;&#10;Matheus">
+        <p class="card-name">Matheus</p>
+        <button class="card-btn">Ver Mensagem</button>
+      </div>
+      
+      <div class="card" data-message="Feliz aniversário, Isabella!&#10;&#10;Que este novo ano da sua vida venha cheio de saúde, paz, conquistas e muitos motivos para sorrir. Que você continue sendo essa pessoa incrível, dedicada e inspiradora que faz a diferença todos os dias. Desejo muito sucesso, felicidade e que todos os seus sonhos se realizem.&#10;&#10;Gabriel">
+        <p class="card-name">Gabriel</p>
+        <button class="card-btn">Ver Mensagem</button>
+      </div>
+      
+      <div class="card" data-message="Feliz aniversário! Você não é apenas uma chefe, mas uma verdadeira mentora. Obrigado por sua sabedoria, apoio e por nos inspirar a ser pessoas melhores. Que seu dia seja incrível!&#10;&#10;Parabéns! Que este novo ano seja ainda mais abençoado, com muita saúde, paz e momentos felizes. É um privilégio ter você como nossa líder e amiga.&#10;&#10;Que a vida continue te presenteando com alegrias e que todos os seus sonhos se realizem. Sua liderança faz a diferença! Parabéns, Isa!&#10;&#10;Ari">
+        <p class="card-name">Ari</p>
+        <button class="card-btn">Ver Mensagem</button>
+      </div>
+      
+      <div class="card" data-message="Querida Isabella,&#10;&#10;Obrigado por ser essa pessoa especial em nossas vidas! Sua presença torna o ambiente de trabalho mais leve e agradável. Desejamos que todos os seus sonhos se realizem.&#10;&#10;Com admiração,&#10;Josué">
+        <p class="card-name">Josué</p>
+        <button class="card-btn">Ver Mensagem</button>
+      </div>
+      
+      <div class="card" data-message="Isabella,&#10;&#10;Que todos os seus sonhos se realizem neste novo ciclo! Você é uma profissional exemplar e uma pessoa maravilhosa. Parabéns por mais um ano de vida e por tudo que você representa para nós.&#10;&#10;Felicidades,&#10;Maurício">
+        <p class="card-name">Maurício</p>
+        <button class="card-btn">Ver Mensagem</button>
+      </div>
+    </div>
+    
+    <div class="final-message">
+      <p>Espero que tenha gostado desta surpresa!</p>
+      <a href="index.html" class="back-btn">Ver novamente</a>
+    </div>
+  </div>
+
+  <div id="messageModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <p id="modalMessage"></p>
+    </div>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.11.5/gsap.min.js"></script>
+  <script src="./script/mensagens.js"></script>
+</body>
+</html>
