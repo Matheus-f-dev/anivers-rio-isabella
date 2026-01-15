@@ -23,9 +23,19 @@ window.addEventListener('load', () => {
 const animationTimeline = () => {
     // split chars that needs to be animated individually
     const textBoxChars = document.getElementsByClassName("hbd-chatbox")[0];
+    const textBoxCharsMaria = document.getElementsByClassName("hbd-chatbox-maria")[0];
+    const textBoxCharsNikolas = document.getElementsByClassName("hbd-chatbox-nikolas")[0];
     const hbd = document.getElementsByClassName("wish-hbd")[0];
 
     textBoxChars.innerHTML = `<span>${textBoxChars.innerHTML
+        .split("")
+        .join("</span><span>")}</span>`;
+
+    textBoxCharsMaria.innerHTML = `<span>${textBoxCharsMaria.innerHTML
+        .split("")
+        .join("</span><span>")}</span>`;
+
+    textBoxCharsNikolas.innerHTML = `<span>${textBoxCharsNikolas.innerHTML
         .split("")
         .join("</span><span>")}</span>`;
 
@@ -107,6 +117,60 @@ const animationTimeline = () => {
     "+=4")
     .to(
         ".four",
+        0.5, {
+            scale: 0.2,
+            opacity: 0,
+            y: -150
+        },
+    "+=1")
+    .from(".four-maria", 0.7, {
+        scale: 0.2,
+        opacity: 0,
+    })
+    .from(".fake-btn-maria", 0.3, {
+        scale: 0.2,
+        opacity: 0,
+    })
+    .staggerTo(
+        ".hbd-chatbox-maria span",
+        1.5, {
+            visibility: "visible",
+        },
+        0.05
+    )
+    .to(".fake-btn-maria", 0.1, {
+        backgroundColor: "rgb(127, 206, 248)",
+    },
+    "+=4")
+    .to(
+        ".four-maria",
+        0.5, {
+            scale: 0.2,
+            opacity: 0,
+            y: -150
+        },
+    "+=1")
+    .from(".four-nikolas", 0.7, {
+        scale: 0.2,
+        opacity: 0,
+    })
+    .from(".fake-btn-nikolas", 0.3, {
+        scale: 0.2,
+        opacity: 0,
+    })
+    .staggerTo(
+        ".hbd-chatbox-nikolas span",
+        1.5, {
+            visibility: "visible",
+        },
+        0.05
+    )
+    .to(".fake-btn-nikolas", 0.1, {
+        backgroundColor: "rgb(127, 206, 248)",
+    },
+    "+=4")
+    .to(
+        ".four-nikolas",
         0.5, {
             scale: 0.2,
             opacity: 0,
@@ -268,6 +332,16 @@ const animationTimeline = () => {
     // Skip animation on fake button click
     const fakeBtn = document.querySelector(".fake-btn");
     fakeBtn.addEventListener("click", () => {
+        tl.seek("party");
+    });
+
+    const fakeBtnMaria = document.querySelector(".fake-btn-maria");
+    fakeBtnMaria.addEventListener("click", () => {
+        tl.seek("party");
+    });
+
+    const fakeBtnNikolas = document.querySelector(".fake-btn-nikolas");
+    fakeBtnNikolas.addEventListener("click", () => {
         tl.seek("party");
     });
 }

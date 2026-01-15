@@ -50,6 +50,24 @@ body {
   width: 600px;
 }
 
+.four-maria .text-box {
+  border: 3px solid #aaa;
+  border-radius: 5px;
+  margin: 0 auto;
+  padding: 10px;
+  position: relative;
+  width: 600px;
+}
+
+.four-nikolas .text-box {
+  border: 3px solid #aaa;
+  border-radius: 5px;
+  margin: 0 auto;
+  padding: 10px;
+  position: relative;
+  width: 600px;
+}
+
 .text-box p {
   margin: 0;
   text-align: left;
@@ -60,6 +78,32 @@ body {
 }
 
 .text-box .fake-btn {
+  background-color: rgb(21, 161, 237);
+  border-radius: 3px;
+  bottom: -50px;
+  color: #fff;
+  padding: .5rem 1rem;
+  position: absolute;
+  right: 5px;
+  cursor: pointer;
+  z-index: 10;
+  pointer-events: auto;
+}
+
+.text-box .fake-btn-maria {
+  background-color: rgb(21, 161, 237);
+  border-radius: 3px;
+  bottom: -50px;
+  color: #fff;
+  padding: .5rem 1rem;
+  position: absolute;
+  right: 5px;
+  cursor: pointer;
+  z-index: 10;
+  pointer-events: auto;
+}
+
+.text-box .fake-btn-nikolas {
   background-color: rgb(21, 161, 237);
   border-radius: 3px;
   bottom: -50px;
@@ -462,6 +506,14 @@ body {
   }
 
   .four .text-box {
+    width: 90%;
+  }
+
+  .four-maria .text-box {
+    width: 90%;
+  }
+
+  .four-nikolas .text-box {
     width: 90%;
   }
 
